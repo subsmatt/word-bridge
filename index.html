@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English → Spanish Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>English → Spanish</h1>
+
+    <div class="input-group">
+      <input
+        type="text"
+        id="inputWord"
+        placeholder="Enter a word or phrase..."
+        autocomplete="off"
+        autofocus
+      />
+      <button id="translateBtn">Translate</button>
+    </div>
+
+    <div id="result" class="result hidden">
+      <span id="outputWord"></span>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <button id="clearBtn" class="clear hidden">Clear</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
